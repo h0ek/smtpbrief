@@ -1,0 +1,41 @@
+{
+  "schema_version": 2,
+  "profiles": [
+    {
+      "name": "Local SMTP lab",
+      "host": "127.0.0.1",
+      "port": 2525,
+      "tls_mode": "plain",
+      "tls_verify": true,
+      "timeout_seconds": 10,
+      "scope_reference": "LOCAL-LAB",
+      "auth_mode": "none",
+      "relay_check": true
+    },
+    {
+      "name": "Authenticated test submission (example)",
+      "host": "smtp.example.invalid",
+      "port": 587,
+      "tls_mode": "starttls",
+      "tls_verify": true,
+      "timeout_seconds": 10,
+      "scope_reference": "LOCAL-LAB",
+      "auth_mode": "required",
+      "auth_username": "account@example.invalid",
+      "sender": "sender@example.invalid",
+      "recipients": [
+        "recipient@example.invalid"
+      ],
+      "relay_check": true,
+      "delivery_check": {
+        "imap_host": "imap.example.invalid",
+        "imap_port": 993,
+        "imap_tls": "implicit",
+        "imap_mailbox": "INBOX",
+        "imap_user": "recipient@example.invalid",
+        "imap_verify_tls": true,
+        "timeout_seconds": 10
+      }
+    }
+  ]
+}

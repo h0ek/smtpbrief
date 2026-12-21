@@ -1,0 +1,6 @@
+Hello,
+
+This is a controlled SMTP submission test.
+
+Regards,
+Security assessment team

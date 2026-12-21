@@ -1,0 +1,54 @@
+# Private configuration
+/config.json
+/config.*.json
+!/config.example.json
+/profiles.json
+/profiles.*.json
+!/profiles.example.json
+/config*.bak
+/profiles*.bak
+*.private.json
+*.local.json
+
+# Runtime data and exports
+/reports/
+/drafts/
+/exports/
+/logs/
+/user_templates/
+*.eml
+*.log
+
+# Secrets and private certificates
+.env
+.env.*
+!/.env.example
+/secrets/
+*.secret
+*.secrets
+*.key
+*.pem
+*.p12
+*.pfx
+*.ppk
+*.jks
+*.keystore
+
+# Python and tool caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+
+# Editor, tool and temporary files
+.pester-cache/
+node_modules/
+*.tmp
+*.temp
+*.swp
+*~
